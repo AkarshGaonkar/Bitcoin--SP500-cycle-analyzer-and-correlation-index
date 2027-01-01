@@ -1,6 +1,6 @@
 # Daily BTC/SP500 Analysis
 
-Latest update: Thu Dec 31 14:01:26 UTC 2026
+Latest update: Fri Jan  1 14:41:04 UTC 2027
 
 Hello my name is Akarsh, and this is my project. 
 This project tracks the relationship between Bitcoin and the S&P 500 using two live, web-based data sources that update every trading day.
@@ -17,11 +17,11 @@ combined chart overlays both so a viewer with no finance background can see when
 periods when both spike or crash at the same time versus periods when Bitcoin behaves differently from stocks. 
 ## Visualizations
 
-### BTC SP500 OVERLAY
-![BTC-SP500-OVERLAY](./btc_sp500_overlay.png)
-
 ### SP500 RETURNS
 ![SP500-RETURNS](./sp500_returns.png)
+
+### BTC SP500 OVERLAY
+![BTC-SP500-OVERLAY](./btc_sp500_overlay.png)
 
 ### BTC RETURN
 ![BTC-RETURN](./btc_return.png)
